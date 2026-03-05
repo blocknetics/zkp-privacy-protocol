@@ -4,23 +4,7 @@ A privacy-preserving identity and credential verification protocol built on Sola
 
 ## Architecture
 
-```
-User (Prover)  →  Off-chain Circuit (Arkworks)  →  Proof + Public Inputs
-                                                          ↓
-                 ┌──────────── Solana On-Chain ────────────────┐
-                 │                                             │
-                 │  ProtocolConfig   (authority, pause, stats) │
-                 │  CredentialRegistry (nullifiers, root)      │
-                 │  MerkleTreeStore (root ring buffer, leaves) │
-                 │  VerifyingKeyAccount (Groth16 VK data)      │
-                 │                                             │
-                 │  Instructions:                              │
-                 │   • initialize         • verify_credential  │
-                 │   • add_credential     • revoke_credential  │
-                 │   • update_merkle_root • batch_verify       │
-                 │   • emergency_pause    • emergency_unpause  │
-                 └─────────────────────────────────────────────┘
-```
+![ZKP Privacy Protocol Architecture](architecture.png)
 
 ## Features
 
