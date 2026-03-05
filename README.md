@@ -6,6 +6,10 @@ A privacy-preserving identity and credential verification protocol built on Sola
 
 ![ZKP Privacy Protocol Architecture](architecture.png)
 
+## Verification Workflow
+
+![ZKP Proof Verification Flow](workflow.png)
+
 ## Features
 
 | Feature | Description |
